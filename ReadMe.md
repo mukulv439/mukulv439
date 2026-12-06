@@ -49,7 +49,7 @@ I specialize in designing **microservices and micro-frontend architectures**, op
 
 ## 💼 Professional Experience (Highlights)
 
-### Software Engineer — Suretek Infosoft (Aug 2024 – Present)
+### Software Engineer — Suretek Infosoft (Jan 2025 – Present)
 - Built and deployed a production-grade RAG service using Python, FastAPI, OpenAI text-embedding-3-small, and Pinecone,
 implementing document chunking, vector indexing, and semantic retrieval to improve retrieval relevance by 25% and reduce manual
 information search time by 40%
