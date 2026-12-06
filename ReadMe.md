@@ -11,10 +11,10 @@
 
 ## 🧑‍💻 About Me
 
-Full-Stack Software Engineer experienced in building scalable, high-performance web applications across Fintech, Logistics, E-commerce, AI,  and Healthcare domains.
+Full-Stack Software Engineer experienced in building scalable, high-performance web applications across Fintech, Logistics, AI,  and Healthcare domains.
 
-I specialize in designing **microservices and micro-frontend architectures**, optimizing performance, and building **production-ready systems** that scale.  
-I’ve supported **5,000+ users in single product launches**, improved latency by **35–40%**, and delivered systems with strong observability and reliability.
+I specialize in designing **microservices and micro-frontend architectures**, optimizing performance, and building **production-ready  AI systems** that scale.  
+
 
 ---
 
@@ -50,6 +50,9 @@ I’ve supported **5,000+ users in single product launches**, improved latency b
 ## 💼 Professional Experience (Highlights)
 
 ### Software Engineer — Suretek Infosoft (Aug 2024 – Present)
+- Built and deployed a production-grade RAG service using Python, FastAPI, OpenAI text-embedding-3-small, and Pinecone,
+implementing document chunking, vector indexing, and semantic retrieval to improve retrieval relevance by 25% and reduce manual
+information search time by 40%
 - Built **independent micro-frontend modules** using React & Redux, Angular, vue, reducing user interactions by **40%**
 - Developed **GraphQL microservices** with Express.js & PostgreSQL, FastAPI, Laravel improving data accuracy by **25%**
 - Implemented CI/CD pipelines and deployed scalable systems on AWS with RAG, AI Models
